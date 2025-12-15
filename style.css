@@ -1,0 +1,224 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    font-family: "Roboto", sans-serif;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #f5f5f5;
+    height: 50px;
+    font-size: 15px;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+ul li:first-child {
+    color: black;
+}
+
+.section ul {
+    display: flex;
+    gap: 20px;
+}
+
+li {
+    list-style: none;   
+    color: #959ba4;
+}
+
+.button {
+    background-color: white;
+    height: 33px;
+    width: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 56px;
+    margin-bottom: 40px;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.conteiner {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.leftSide,
+.rightSide {
+    margin: 0;
+}
+
+.conteiner1,
+.conteiner2 {
+    box-sizing: border-box;
+    border: 1px solid #e5e5e5;
+    width: 259px;
+    height: 102px;
+    margin-top: 20px;
+}
+
+.input {
+    width: 230px;
+    height: 38px;
+    margin-top: 11px;
+    margin-left: 14px;
+    border: 1px solid white;
+    font-size: 36px;
+    outline: none;
+}
+
+.input::-webkit-outer-spin-button,
+.input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.blok1,
+.blok2 {
+    display: flex;
+    width: 260px;
+    border: 1px solid #e5e5e5;
+    height: 30px;
+    margin-top: 22px;
+}
+
+.blok1 button,
+.blok2 button {
+    margin-bottom: 22px;
+    border: 1px solid #e5e5e5;
+    font-size: 12px;
+    height: 30px;
+    width: 65px;
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.blok1 button.active {
+    background-color: #833ae0;
+    color: white;
+}
+
+.blok2 button.active {
+    background-color: #833ae0;
+    color: white;
+}
+
+p {
+    color: #9f9f9f;
+}
+
+.conteiner button {
+    color: #9f9f9f;
+}
+
+/* Mobile - 360px to 767px */
+@media screen and (min-width: 360px) and (max-width: 767px) {
+    header {
+        height: auto;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    header img {
+        width: 80px;
+        height: auto;
+    }
+
+    .section ul {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 10px;
+        justify-content: center;
+    }
+
+    .button {
+        height: 28px;
+        width: 50px;
+        font-size: 12px;
+    }
+
+    h1 {
+        font-size: 20px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .conteiner {
+        gap: 20px;
+    }
+
+    .conteiner1,
+    .conteiner2 {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .blok1,
+    .blok2 {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .input {
+        font-size: 28px;
+        width: calc(100% - 28px);
+    }
+}
+
+/* Tablet - 768px to 1023px */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    header {
+        padding: 10px 30px;
+    }
+
+    .section ul {
+        gap: 15px;
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-top: 40px;
+        margin-bottom: 35px;
+    }
+
+    .conteiner {
+        gap: 30px;
+    }
+}
+
+/* Desktop - 1024px to 1439px */
+@media screen and (min-width: 1024px) and (max-width: 1439px) {
+    header {
+        padding: 0 40px;
+    }
+
+    .section ul {
+        gap: 18px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .conteiner {
+        gap: 60px;
+    }
+}
